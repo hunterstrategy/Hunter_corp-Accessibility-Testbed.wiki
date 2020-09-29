@@ -26,3 +26,5 @@ Drag and Drop Match was implemented to add Screen Reader enhancements to the [Te
    Use a CDKDropList with a nested Material Menu to create a loop over a defined structure that represents the question options and drop bays. The best way to handle focus is unknown, currently 2 options are implemented. Basic match focus finds the next best item to pass focus onto after a selection, usually the next item in the list of the object that was moved, or the first item of the next list as long as its not the same item moved. The Secondary option maintains focus on the moved element so a user must navigate back and forth for each selection. 
 
 5. Known Deficiencies and Potential Improvements
+
+   • Alternate focus drag and drop; NVDA:  When an item is moved, the title of the page is read after the move notification, “Hunter Accessibility Research Test Bed”. Does not appear in the initial drag and drop prototype. 
