@@ -1,4 +1,4 @@
-Data Table was implemented to add Screen Reader enhancements the [TestNav Match Table Grid](https://tn8styleguide.testnav.com/match-table-grid.php)
+Data Table was implemented to add Screen Reader enhancements to the [TestNav Match Table Grid](https://tn8styleguide.testnav.com/match-table-grid.php)
 
 1. Analysis of Solution and Identified deficiencies to address
 
