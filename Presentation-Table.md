@@ -1,4 +1,4 @@
-Presentation Table was implemented to add Screen Reader enhancements the [TestNav Match Table Grid](https://tn8styleguide.testnav.com/match-table-grid.php) and as an alternative to the HART Data Table by making a component that is easier for less proficient screen reader users to use by not incorporating table navigation.
+Presentation Table was implemented to add Screen Reader enhancements to the [TestNav Match Table Grid](https://tn8styleguide.testnav.com/match-table-grid.php) and as an alternative to the HART Data Table by making a component that is easier for less proficient screen reader users to use by not incorporating table navigation.
 
 1. Analysis of Solution and Identified deficiencies to address
 
