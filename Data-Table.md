@@ -23,3 +23,5 @@ Data Table was implemented to add Screen Reader enhancements to the [TestNav Mat
 
 
 5. Known Deficiencies and Potential Improvements
+
+   •	Using tab navigation into the radio button element (column 2) causes a block of NVDA table cell navigation shortcuts (ctrl+alt+arrow key). User is required to hit ‘escape’ key OR to navigate past radio button element to checkbox element (column 3) then execute table cell navigation.
