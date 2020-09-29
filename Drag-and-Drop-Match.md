@@ -6,15 +6,23 @@ Drag and Drop Match was implemented to add Screen Reader enhancements to the [Te
 
 2. Initial implementation and Assumptions.
 
-   To implement a keyboard accessible drag and drop on HART, a CDKDropListGroup was implemented in addition to an interface that ensured an object structure that could be easily traverse and manage the values of each drop bay. custom drop and focus functions have been written to maintain the arrays and handle the focus of the page and would instead of the default CDKDrop functionality which would be handled by changing the `(cdkDropListDropped)="dropCustom($event)"` in the cdkDropList.
+   To implement a keyboard accessible drag and drop on HART, a CDKDropListGroup was implemented in addition to an interface that ensured an object structure that could be easily traverse and manage the values of each drop bay. Then a Mat Menu was implemented that looped through the object. Custom drop and focus functions have been written to maintain the arrays and handle the focus of the page and would instead of the default CDKDrop functionality which would be handled by changing the `(cdkDropListDropped)="dropCustom($event)"` in the cdkDropList.
 
 3. Solution Attempts
 * 3.1 Created a working CDKDroplist implementation that moves the values around.
 
+   Using the CDKdroplist with a child Mat-Menu component it was possible to make a successful analog to the TestNav version. This treated the buttons containing the menu as the "draggable" items that could be placed in any option. There were some issues with reliably moving with only keyboard navigation elements due to the nested complexity of the DOM which required further refinement. However all elements could be successfully read by screen readers as well as providing data on the number of options in each bay.
+
 * 3.2 Reliability of moving options around
+
+   This cleanup implementation focused on making robust html markup, this was done by simplifying the html structure and ensuring objects were not making recursive calls unintentionally. The custom drop functionality was refined to handle where focus would pass on a drop event. While the functionality was successful there was still a lack of context being given to a user to notify of selection movements so an aria live region would needed
 
 * 3.3 Aria Live regions 
 
+  An aria live region used a string attribute of the component to "flash" messages into the live region to provide updates to the user. This attribute was set based on the results of drop functions in the controller so any relevant information could be broadcast to the user.
+
 4. Implementation Recommendations
+
+   Use a CDKDropList with a nested Material Menu to create a loop over a defined structure that represents the question options and drop bays. The best way to handle focus is unknown, currently 2 options are implemented. Basic match focus finds the next best item to pass focus onto after a selection, usually the next item in the list of the object that was moved, or the first item of the next list as long as its not the same item moved. The Secondary option maintains focus on the moved element so a user must navigate back and forth for each selection. 
 
 5. Known Deficiencies and Potential Improvements
