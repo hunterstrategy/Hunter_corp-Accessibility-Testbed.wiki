@@ -1,8 +1,14 @@
+Drag and Drop Match was implemented to add Screen Reader enhancements to the [TestNav Match Table Grid](https://tn8styleguide.testnav.com/match-table-grid.php)
+
 1. Analysis of Solution and Identified deficiencies to address
-2. Initial implementation and Assumptions
+   
+2. Initial implementation and Assumptions.
+
 3. Solution Attempts
-   3.1 Attempt #1 and its outcomes
-   3.2 Attempt #2 and its outcome
-   3.3 Working Solution
-4. Working Solution Breakdown.
-5. Implementation Recommendations
+* 3.1 Create aria labels by tracking row and column in the data table
+
+* 3.2 Create Aria labels in the input components
+
+4. Implementation Recommendations
+
+5. Known Deficiencies and Potential Improvements
