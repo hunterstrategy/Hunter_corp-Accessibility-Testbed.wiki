@@ -15,7 +15,7 @@ Drag and Drop Match was implemented to add Screen Reader enhancements to the [Te
 
 * 3.2 Reliability of moving options around
 
-   This cleanup implementation focused on making robust html markup, this was done by simplifying the html structure and ensuring objects were not making recursive calls unintentionally. The custom drop functionality was refined to handle where focus would pass on a drop event. While the functionality was successful there was still a lack of context being given to a user to notify of selection movements so an aria live region would needed
+   This cleanup implementation focused on making robust html markup, this was done by simplifying the html structure and ensuring objects were not making recursive calls unintentionally. The custom drop functionality was refined to handle where focus would pass on a drop event. While the functionality was successful there was still a lack of context being given to a user to notify of selection movements so an aria live region would needed.
 
 * 3.3 Aria Live regions 
 
