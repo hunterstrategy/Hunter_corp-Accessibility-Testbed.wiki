@@ -6,9 +6,9 @@ Functional Items
 1. [Presentation Table](https://github.com/hunterstrategy/Hunter_corp-Accessibility-Testbed/wiki/Presentation-Table)
 2. [Data Table](https://github.com/hunterstrategy/Hunter_corp-Accessibility-Testbed/wiki/Data-Table)
 3. [Drag and Drop Match](https://github.com/hunterstrategy/Hunter_corp-Accessibility-Testbed/wiki/Drag-And-Drop-Match) 
-4. [Hotspot](https://github.com/hunterstrategy/Hunter_corp-Accessibility-Testbed/wiki/Hotspot) 
-5. [Hotspot Single Choice](https://github.com/hunterstrategy/Hunter_corp-Accessibility-Testbed/wiki/Hotspot-Single-Choice) 
-5. [Hotspot Max Choice](https://github.com/hunterstrategy/Hunter_corp-Accessibility-Testbed/wiki/Hotspot-Max-Choice)
+4. [Hotspot - Multiple Cardinality](https://github.com/hunterstrategy/Hunter_corp-Accessibility-Testbed/wiki/Hotspot) 
+5. [Hotspot - Single Cardinality](https://github.com/hunterstrategy/Hunter_corp-Accessibility-Testbed/wiki/Hotspot-Single-Choice) 
+5. [Hotspot - Max Choice](https://github.com/hunterstrategy/Hunter_corp-Accessibility-Testbed/wiki/Hotspot-Max-Choice)
 
 
 
