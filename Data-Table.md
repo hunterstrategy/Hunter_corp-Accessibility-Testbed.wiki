@@ -24,4 +24,6 @@ Data Table was implemented to add Screen Reader enhancements to the [TestNav Mat
 
 5. Known Deficiencies and Potential Improvements
 
-   •	Using tab navigation into the radio button element (column 2) causes a block of NVDA table cell navigation shortcuts (ctrl+alt+arrow key). User is required to hit ‘escape’ key OR to navigate past radio button element to checkbox element (column 3) then execute table cell navigation.
+   *   Using tab navigation into the radio button element (column 2) causes a block of NVDA table cell navigation shortcuts (ctrl+alt+arrow key). User is required to hit ‘escape’ key OR to navigate past radio button element to checkbox element (column 3) then execute table cell navigation.
+
+   *   AngularJS's use of radio buttons treats the set of radio buttons as one single element. As a result, only one radio button is included in the tab order; cannot consistently tab between radio button elements. User may tab into the element itself, then use arrow keys to navigate between radio button selections. By default, selected option moves with the interactive element in focus; user can press "escape" key to navigate to other radio button options without changing the current selection. 
