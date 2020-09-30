@@ -1,4 +1,4 @@
-Data Table was implemented to add Screen Reader enhancements to the [TestNav Match Table Grid](https://tn8styleguide.testnav.com/match-table-grid.php)
+[Data Table](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/example) was implemented to add Screen Reader enhancements to the [TestNav Match Table Grid](https://tn8styleguide.testnav.com/match-table-grid.php)
 
 1. Analysis of Solution and Identified Deficiencies to Address:
 
