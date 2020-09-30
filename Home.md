@@ -10,5 +10,11 @@ Functional Items
 5. [Hotspot - Single Cardinality](https://github.com/hunterstrategy/Hunter_corp-Accessibility-Testbed/wiki/Hotspot-Single-Cardinality) 
 5. [Hotspot - Max Choice](https://github.com/hunterstrategy/Hunter_corp-Accessibility-Testbed/wiki/Hotspot-Max-Choice)
 
+Functional Items are still in prototype phase. Thus far, testing and enhancements have been reviewed and considered primarily through the following specifications:
 
+-OS: Windows 10
+-Browser: Chrome
+-Screen readers: NVDA, JAWS
+
+For the best user experience, it is recommended that testing occur using the above mentioned specifications. Additional review and enhancements will need to be considered in order to expand versatility across operating systems, browsers and assistive technology.
 
