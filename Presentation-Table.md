@@ -1,4 +1,4 @@
-[Presentation Table](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/table) was implemented to add Screen Reader enhancements to the [TestNav Match Table Grid](https://tn8styleguide.testnav.com/match-table-grid.php) and as an alternative to the HART Data Table by making a component that is easier for less proficient screen reader usage by not incorporating table navigation.
+[Presentation Table](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/table) was implemented to add Screen Reader enhancements to the [TestNav Match Table Grid](https://tn8styleguide.testnav.com/match-table-grid.php) and as an alternative to the HART [Data Table](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/example) by making a component that is easier for less proficient screen reader usage by not incorporating table navigation.
 
 1. Analysis of Solution and Identified deficiencies to address:
 
