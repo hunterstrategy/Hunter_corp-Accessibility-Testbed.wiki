@@ -1,14 +1,14 @@
 [Drag and Drop Match](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match) and [Drag and Drop Match-Alternate Focus](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match-alt) were implemented to add Screen Reader enhancements to the [TestNav Match](https://tn8styleguide.testnav.com/match.php)
 
-1. Analysis of Solution and Identified deficiencies to address
+1. Analysis of Solution and Identified deficiencies to address:
 
-   The TestNav solution was quite robust for keyboard usage but lacked desired screen reader notification to users on the available options and status changes / movement of selections. As an example, a notification that a selection was moved form options to invertebrate, or that cats was the 3rd option in a list of 4.
+   The TestNav solution was quite robust for keyboard usage but lacked desired screen reader notification to users on the available options and status changes / movement of selections. As an example, a notification that a selection was moved from options to invertebrate, or that cats was the 3rd option in a list of 4.
 
-2. Initial implementation and Assumptions.
+2. Initial implementation and Assumptions:
 
-   To implement a keyboard accessible drag and drop on HART, a CDKDropListGroup was implemented in addition to an interface that ensured an object structure that could be easily traverse and manage the values of each drop bay. Then a Mat Menu was implemented that looped through the object. Custom drop and focus functions have been written to maintain the arrays and handle the focus of the page and would instead of the default CDKDrop functionality which would be handled by changing the `(cdkDropListDropped)="dropCustom($event)"` in the cdkDropList.
+   To implement a keyboard accessible drag and drop on HART, a CDKDropListGroup was used in addition to a basic interface object that ensured easily traversed and managed the values of each drop bay. A Mat Menu was implemented that looped through the object to create the menu list of other bays to move to. Custom drop and focus functions have been written to maintain the arrays and handle the focus of the page and would instead of the default CDKDrop functionality which would be handled by changing the `(cdkDropListDropped)="dropCustom($event)"` in the cdkDropList.
 
-3. Solution Attempts
+3. Solution Attempts:
 * 3.1 Created a working CDKDroplist implementation that moves the values around.
 
    Using the CDKdroplist with a child Mat-Menu component it was possible to make a successful analog to the TestNav version. This treated the buttons containing the menu as the "draggable" items that could be placed in any option. There were some issues with reliably moving with only keyboard navigation elements due to the nested complexity of the DOM which required further refinement. However all elements could be successfully read by screen readers as well as providing data on the number of options in each bay.
@@ -21,11 +21,11 @@
 
   An aria live region used a string attribute of the component to "flash" messages into the live region to provide updates to the user. This attribute was set based on the results of drop functions in the controller so any relevant information could be broadcast to the user.
 
-4. Implementation Recommendations
+4. Implementation Recommendations:
 
    Use a CDKDropList with a nested Material Menu to create a loop over a defined structure that represents the question options and drop bays. The best way to handle focus is unknown, currently 2 options are implemented. Basic match focus finds the next best item to pass focus onto after a selection, usually the next item in the list of the object that was moved, or the first item of the next list as long as its not the same item moved. The Secondary option maintains focus on the moved element so a user must navigate back and forth for each selection. 
 
-5. Known Deficiencies and Potential Improvements
+5. Known Deficiencies and Potential Improvements:
 
    * [Alternate Focus Drag and Drop](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match-alt) (NVDA): When an item is moved, the title of the page is read after the move notification, “Hunter Accessibility Research Test Bed”. Does not appear in the initial drag and drop prototype.
 
