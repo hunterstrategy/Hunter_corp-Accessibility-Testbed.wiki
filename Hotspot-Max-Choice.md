@@ -1,4 +1,4 @@
-Hotspot Max Choice was implemented to add Screen Reader enhancements to the [TestNav Hotspot](https://tn8styleguide.testnav.com/hotspot-max-choices.php)
+Hotspot Max Choice was implemented to add Screen Reader enhancements to the [TestNav Hotspot](https://tn8styleguide.testnav.com/hotspot-max-choices.php) and as an alternative to the HART multiple cardinality providing a component that implements a more robust reactive form and with max option implementations.
 
 1. Analysis of Solution and Identified deficiencies to address
 
@@ -6,21 +6,19 @@ Hotspot Max Choice was implemented to add Screen Reader enhancements to the [Tes
    
 2. Initial implementation and Assumptions.
 
-   The solution uses a basic html image with Material checkboxes overlaid using custom CSS class for each option. This option may not be as robust as the TestNav implementation but is the best that could be written given an outside understanding of the TestNav Hotspot.
+   The solution cloned the initial HART Hotspot component and then implemented a reactive form. Several attributes are used to set and track the max limit of selections and the current amount of selections. An OptionData object is used to allow for more configurable questions. custom click and submit functions are called to handle the accessibility notifications to broadcast to an aria live region. 
 
 3. Solution Attempts
-* 3.1 Add Aria Labels and Material buttons for overlaid inputs
 
-   Simple addition of aria labels in the overlaid inputs provided necessary screen reader context. However no notification was provided to a user on a selection meaning a user might not know if the selection was successful a minor update was needed.
+* 3.1 Implement Hotspot with Reactive Form
 
-* 3.2 Replace Material buttons with Material Checkboxes
-   
-   Swapping buttons for checkboxes allowed for responsive feedback on user selections of overlaid options.
+* 3.2 Disabled vs Do Nothing on max count
+
+   A major distinction is that disabled options are removed from the screen reader's scope and wont be read to a user after the max selection is made. This prevents users from gaining the full context of the question and can lead to them inadvertently providing incorrect answers, to remedy this, there is no conditional disabling of fields instead the max limit prevents additional entries from being added to the list and notifying users through the aria live region that the max limit was already reached
 
 4. Implementation Recommendations
 
-   For overlaid images using checkboxes with appropriate aria labels are the main considerations. They should be part of the test question itself as the overlaid image is key to understanding how to answer the question and so the aria labels must enable the user to successfully answer the question.
-
+   For overlaid images using checkboxes with appropriate aria labels are the main considerations. They should be part of the test question itself as the overlaid image is key to understanding how to answer the question and so the aria labels must enable the user to successfully answer the question. Reactive Forms provide significant boilerplate and pair will with Material implementations. Making the decision on how max choice is handled is important but no definitive answer is made, however going forward it is suggested to prevent values from being added instead of blanket disabling of fields.
 
 5. Known Deficiencies and Potential Improvements
 
