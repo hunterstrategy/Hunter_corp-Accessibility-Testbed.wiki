@@ -1,4 +1,4 @@
-Hotspot Max Choice was implemented to add Screen Reader enhancements to the [TestNav Hotspot](https://tn8styleguide.testnav.com/hotspot-max-choices.php) and as an alternative to the HART multiple cardinality providing a component that implements a more robust reactive form and with max option implementations.
+Hotspot Max Choice was implemented to add Screen Reader enhancements to the [TestNav Max Choice Hotspot](https://tn8styleguide.testnav.com/hotspot-max-choices.php) and as an alternative to the HART multiple cardinality providing a component that implements a more robust reactive form and with max option implementations.
 
 1. Analysis of Solution and Identified deficiencies to address
 
