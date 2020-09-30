@@ -29,4 +29,6 @@
 
    * [Alternate Focus Drag and Drop](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match-alt) (NVDA): When an item is moved, the title of the page is read after the move notification, “Hunter Accessibility Research Test Bed”. Does not appear in the initial drag and drop prototype.
 
+   * JAWS: Issue for voicing of item movement—notification still has lag time.  Issue appears to be resolved using NVDA.
+
    * Reviewing potential to add tables into this item might yield enhancement of accessibility controls (IE the ability to navigate selectable options via ctrl+alt+arrow keys in addition to navigation using the up/down arrow keys). 
