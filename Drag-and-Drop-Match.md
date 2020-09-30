@@ -1,4 +1,4 @@
-[Drag and Drop Match](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match) and [Drag and Drop Match-Alternate Focus](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match-alt) were implemented to add Screen Reader enhancements to the [TestNav Match](https://tn8styleguide.testnav.com/match.php). The original [Drag and Drop Match](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match) moves focus to the top item in the top menu (first remaining item in "Options" menu). [Drag and Drop Match-Alternate Focus](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match-alt) leaves the current item selected following placement into another bay.
+[Drag and Drop Match](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match) and [Drag and Drop Match-Alternate Focus](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match-alt) were implemented to add screen reader enhancements to the [TestNav Match](https://tn8styleguide.testnav.com/match.php).
 
 1. Analysis of Solution and Identified deficiencies to address:
 
