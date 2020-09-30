@@ -1,4 +1,4 @@
-[Drag and Drop Match](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match) and [Drag and Drop Match-Alternate Focus](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match-alt) were implemented to add Screen Reader enhancements to the [TestNav Match](https://tn8styleguide.testnav.com/match.php)
+[Drag and Drop Match](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match) and [Drag and Drop Match-Alternate Focus](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match-alt) were implemented to add Screen Reader enhancements to the [TestNav Match](https://tn8styleguide.testnav.com/match.php). The original [Drag and Drop Match](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match) moves focus to the top item in the top menu (first remaining item in "Options" menu). [Drag and Drop Match-Alternate Focus](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match-alt) leaves the current item selected following placement into another bay.
 
 1. Analysis of Solution and Identified deficiencies to address:
 
@@ -23,7 +23,7 @@
 
 4. Implementation Recommendations:
 
-   Use a CDKDropList with a nested Material Menu to create a loop over a defined structure that represents the question options and drop bays. The best way to handle focus is unknown, currently 2 options are implemented. Basic match focus finds the next best item to pass focus onto after a selection, usually the next item in the list of the object that was moved, or the first item of the next list as long as its not the same item moved. The Secondary option maintains focus on the moved element so a user must navigate back and forth for each selection. 
+   Use a CDKDropList with a nested Material Menu to create a loop over a defined structure that represents the question options and drop bays. The best way to handle focus is unknown, currently 2 options are implemented. [Basic match](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match) focus finds the next best item to pass focus onto after a selection, usually the first item in the list of the object that was moved (IE user places an item in either "vertebrate" or "invertebrate", focus reverts to first remaining item in the "Options" bay), OR the first item of the next list as long as its not the same item moved. The [Alternate Focus](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match-alt) option maintains focus on the currently selected (moved) element so a user must navigate back and forth for each selection. 
 
 5. Known Deficiencies and Potential Improvements:
 
