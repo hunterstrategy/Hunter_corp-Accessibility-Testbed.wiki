@@ -1,4 +1,4 @@
-Hotspot was implemented to add Screen Reader enhancements to the [TestNav Hotspot](https://tn8styleguide.testnav.com/hotspot.php)
+[Hotspot - Multiple Cardinality](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/hotspot) was implemented to add Screen Reader enhancements to the [TestNav Hotspot](https://tn8styleguide.testnav.com/hotspot.php)
 
 1. Analysis of Solution and Identified deficiencies to address
 
@@ -20,6 +20,5 @@ Hotspot was implemented to add Screen Reader enhancements to the [TestNav Hotspo
 4. Implementation Recommendations
 
    For overlaid images using checkboxes with appropriate aria labels are the main considerations. They should be part of the test question itself as the overlaid image is key to understanding how to answer the question and so the aria labels must enable the user to successfully answer the question.
-
 
 5. Known Deficiencies and Potential Improvements
