@@ -1,4 +1,4 @@
-Hotspot Max Choice was implemented to add Screen Reader enhancements to the [TestNav Max Choice Hotspot](https://tn8styleguide.testnav.com/hotspot-max-choices.php) and as an alternative to the HART multiple cardinality providing a component that implements a more robust reactive form and with max option implementations.
+[Hotspot Max Choice](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/hotspot-max) was implemented to add Screen Reader enhancements to the [TestNav Max Choice Hotspot](https://tn8styleguide.testnav.com/hotspot-max-choices.php) and as an alternative to the HART multiple cardinality providing a component that implements a more robust reactive form and with max option implementations.
 
 1. Analysis of Solution and Identified deficiencies to address
 
@@ -22,4 +22,6 @@ Hotspot Max Choice was implemented to add Screen Reader enhancements to the [Tes
 
 5. Known Deficiencies and Potential Improvements
 
-   No alert is provided when Enter/Space is pressed over an unavailable item (one choice has already been selected). It would be helpful if an alert could be generated to remind the user that they have already selected the maximum number of choices permitted.
+   * No alert is provided when Enter/Space is pressed over an unavailable item (one choice has already been selected). It would be helpful if an alert could be generated to remind the user that they have already selected the maximum number of choices permitted.
+
+   * As each item is a standalone prototype, continuing to navigate the page using the down arrow key will result in a "dead end" for the user where navigation past the final interactive item will not change the item in focus and will cause a loop in the screen reader output. After reaching the end of the page, the resulting screen reader output will either voice the current number of selections OR the status of the final interactive checkbox item (Ex. "The maximum number of selections have already been made"; "all options have been deselected"; "clickable checkbox not checked option four of four on Texas") 
