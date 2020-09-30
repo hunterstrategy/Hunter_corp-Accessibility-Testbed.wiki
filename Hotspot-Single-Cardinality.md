@@ -10,11 +10,11 @@ Hotspot Single Cardinality was implemented to add Screen Reader enhancements to 
 
 3. Solution Attempts
 
-* 3.1 Implement Single Cardinality Hotspot with Radio buttons
+* 3.1 Implement [Single Cardinality Hotspot with Radio Buttons](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/hotspot-single)
    
    The Initial version was cloned from the hotspot implementation and the checkboxes were replaced with radio buttons to ensure only a single selection was made. This worked as expected and provided full accessibility and context but it was not an optimal experience as the process of navigating through the options selected them.
 
-* 3.2 Implement Single Cardinality Hotspot using Max choice Implementation
+* 3.2 Implement [Single Cardinality Hotspot using Max Choice Implementation](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/hotspot-single-alt)
  
    This version is an alternative to the initial radio buttons and is cloned from the max choice implementation but with different configuration settings, it provides the same single cardinality functionality while also being more robust fro screen reader usage and implements a live region for messaging the user on status.
 
