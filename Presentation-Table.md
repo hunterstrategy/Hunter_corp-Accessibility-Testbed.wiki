@@ -9,11 +9,11 @@ Presentation Table was implemented to add Screen Reader enhancements to the [Tes
    The solution uses a basic html table looping over a generic DataSource object to provide relevant question information. Material checkboxes and Material radio buttons were used to demonstrate accessibility of different inputs.
 
 3. Solution Attempts:
-* 3.1 Create a Material table and remove roles -
+* 3.1 Create a Material table and remove roles
 
    The first solution cloned the data table implementation and removed role attributes from almost all DOM elements, setting `role="presentation"`, with the exception of the inputs which were nested in a `<div></div.` tag. While the navigation was simple there were minor issues that occurred from using a radio button on the y axis that caused disorienting screen reader and tab navigation so a rework was done to improve usability.
 
-* 3.2 Invert The X and Y axis and simplify the table -
+* 3.2 Invert The X and Y axis and simplify the table
  
    The second solution noted that when presenting information to a user, having inputs that go back and forth with focus can be very confusing, especially with radio buttons. To address this, the mat table was reworked as standard html table so the x and y axis could be flipped. This allowed for the radio button input and checkbox input to be on rows and making traversal of the DOM more intuitive. The question being asked are now read top-bottom left-right before moving to the next question. This in addition to setting all roles to presentation allows the table to act as a standard series of questions while maintaining the visual presentation for users.
 
