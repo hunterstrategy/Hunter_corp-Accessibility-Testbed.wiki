@@ -27,4 +27,4 @@ Drag and Drop Match was implemented to add Screen Reader enhancements to the [Te
 
 5. Known Deficiencies and Potential Improvements
 
-   • Alternate focus drag and drop; NVDA:  When an item is moved, the title of the page is read after the move notification, “Hunter Accessibility Research Test Bed”. Does not appear in the initial drag and drop prototype. 
+   * [Alternate Focus Drag and Drop](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/match-alt) (NVDA): When an item is moved, the title of the page is read after the move notification, “Hunter Accessibility Research Test Bed”. Does not appear in the initial drag and drop prototype. 
