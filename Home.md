@@ -16,5 +16,5 @@ Functional Items are still in prototype phase. Thus far, internal testing and en
 * Browser: Chrome
 * Screen readers: NVDA, JAWS
 
-For the best user experience, it is recommended that testing occur using the above mentioned specifications. Additional review and enhancements will need to be considered in order to expand versatility across operating systems, browsers and assistive technology.
+For the best user experience, it is recommended that testing occur using the above mentioned specifications. Additional testing and review of additional enhancements will need to be considered in order to expand versatility across operating systems, browsers and assistive technology.
 
