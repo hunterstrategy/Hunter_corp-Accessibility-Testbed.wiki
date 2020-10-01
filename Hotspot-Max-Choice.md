@@ -24,4 +24,6 @@
 
    * No alert is provided when Enter/Space is pressed over an unavailable item (one choice has already been selected). It would be helpful if an alert could be generated to remind the user that they have already selected the maximum number of choices permitted.
 
+   * It would be helpful for the user to hear the selection status first (reverse screen reader output). If selecting the option, output would ideally state e.g. "Clickable checkbox not checked option 1 of 4 on Maine; checked/selected; one choice of a maximum of two have been made". If deselecting the option, screen reader output would state e.g. "Clickable checkbox checked option 1 of 4 on Maine; unselected; zero/one choices of a maximum of two have been made".
+
    * As each item is a standalone prototype, continuing to navigate the page using the down arrow key will result in a "dead end" for the user where navigation past the final interactive item will not change the item in focus and will cause a loop in the screen reader output. After reaching the end of the page, the resulting screen reader output will either voice the current number of selections OR the status of the final interactive checkbox item (Ex. "The maximum number of selections have already been made"; "all options have been deselected"; "clickable checkbox not checked option four of four on Texas") 
