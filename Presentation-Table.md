@@ -22,3 +22,7 @@
    Using a table to provide a different experience for users is helpful, but if the table is purely a visual convenience to ask questions it is possible a table representation is not the appropriate choice for the question. Using the aria-labels and basic looping in coordination with setting table roles to presentation makes a easily navigable table. Setting the axis for the questions so that they are read in order by related questions is a noted consideration to make as well. Radio buttons are not a good input for tables as the way they handle and maintain focus can allow inputs to be skipped unknowingly by users.
 
 5. Known Deficiencies and Potential Improvements:
+
+   * Angular's use of radio buttons treats the set of radio buttons as one single element. As a result, only one radio button is included in the tab order; cannot consistently tab between radio button elements. User may tab into the element itself, then use arrow keys to navigate between radio button selections. By default, selected option moves with the interactive element in focus. 
+
+   * Consider replacing radio buttons of the top ("is bald headed") row with "max choice of one" checkbox implementation similar to the [Single Cardinality with Checkbox](https://hunterstrategy.github.io/Hunter_corp-Accessibility-Testbed/#/hotspot-single-alt) item. 
